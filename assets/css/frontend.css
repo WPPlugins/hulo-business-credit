@@ -1,0 +1,11 @@
+.hulo-bc-tabs{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
+.hulo-bc-tabs a{text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+.hulo-bc-tabs a.is-active{border-bottom-color:currentColor;font-weight:600}
+.hulo-bc-available{font-weight:600;margin:6px 0}
+.hulo-bc-ineligible{color:#b32d2e}
+.hulo-bc-account table{width:100%;border-collapse:collapse}
+.hulo-bc-account th,.hulo-bc-account td{text-align:left;vertical-align:top;padding:.35em .6em .35em 0}
+.hulo-bc-statement table{font-size:.875em}
+.hulo-bc-statement td:first-child,.hulo-bc-account .hulo-bc-num,.hulo-bc-account .hulo-bc-amount{white-space:nowrap}
+.hulo-bc-statement .hulo-bc-num{text-align:right}
+.hulo-bc-form-inline{display:inline-block;margin:4px 8px 4px 0}

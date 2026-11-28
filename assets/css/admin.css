@@ -1,0 +1,17 @@
+.hulo-bc-tiles{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.hulo-bc-tile{background:#fff;border:1px solid #dcdcde;border-radius:4px;padding:10px 14px;min-width:150px}
+.hulo-bc-tile>span{display:block;color:#646970;font-size:12px}.hulo-bc-tile strong{font-size:17px}
+.hulo-bc-cols{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0}
+.hulo-bc-card{background:#fff;border:1px solid #dcdcde;border-radius:4px;padding:12px 16px;flex:1 1 420px;min-width:0}
+.hulo-bc-form{display:inline-block;margin:4px 8px 4px 0}
+.hulo-bc-filter{margin:10px 0}
+.hulo-bc-badge{background:#dba617;color:#fff;border-radius:8px;padding:0 6px;font-size:11px}
+.hulo-bc-st-overdue{color:#b32d2e;font-weight:600}.hulo-bc-st-paid{color:#00a32a}
+.hulo-bc-preview{width:100%;max-width:720px;height:520px;border:1px solid #dcdcde;background:#fff}
+.hulo-bc-aging th,.hulo-bc-aging td{text-align:center}
+.hulo-bc-inline-notice{padding:8px}
+.hulo-bc-customer-search{min-width:320px}
+.hulo-bc-narrow{max-width:720px}
+.hulo-bc-statement .hulo-bc-num,.hulo-bc-lines .hulo-bc-num{text-align:right}
+.hulo-bc-wide{width:100%}
+.hulo-bc-pro-note{margin-top:24px}
